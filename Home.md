@@ -1,6 +1,12 @@
 Welcome to the Unofficial-Dropbox-Client wiki!
 
-
+* upload local files 
+* upload remote files 
+* upload folders
+* download single files
+* download multi files as zip
+* download folders as zip
+* copy cut delete rename files/folders
 * sending files from your dropbox account to:
 1. +pcloud
 1. +Mirrored

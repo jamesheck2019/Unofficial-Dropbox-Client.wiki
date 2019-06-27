@@ -7,6 +7,8 @@ Welcome to the Unofficial-Dropbox-Client wiki!
 * download multi files as zip
 * download folders as zip
 * copy cut delete rename files/folders
+* list public files
+* explore public folder
 * sending files from your dropbox account to:
 1. +pcloud
 1. +Mirrored

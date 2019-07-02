@@ -4,7 +4,7 @@ Welcome to the Unofficial-Dropbox-Client wiki!
 * upload remote files 
 * upload folders
 * download single files
-* download multi files as zip
+* download multi files as zip [(video)](https://streamable.com/8goj4)
 * download folders as zip
 * copy cut delete rename files/folders
 * copy cut delete [Multiple](https://i.postimg.cc/q7vmc6hM/ure-Wiz554.png) files/folders

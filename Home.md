@@ -8,7 +8,8 @@ Welcome to the Unofficial-Dropbox-Client wiki!
 * download folder as zip [(video)](https://streamable.com/8goj4)
 * copy cut delete rename files/folders
 * copy cut delete [Multiple](https://i.postimg.cc/q7vmc6hM/ure-Wiz554.png) files/folders
-* list public files
+* list public files of folder or account
+* create Multiple files public link
 * explore public folder [(Screenshot)](https://i.postimg.cc/KvYR2ZM3/ure-Wiz555.png)
 * download single file from a public folder [(Screenshot)](https://i.postimg.cc/KzqhryvC/0ure-Wiz555.png)
 * sending files from your dropbox account to:
